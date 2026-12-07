@@ -11,7 +11,7 @@ What I believe:
 &gt; Conventional employment was never the plan. I think in terms of building, not joining.  
 &gt; Speed and pragmatism &gt; perfection. Ship fast, iterate, measure traction.  
 &gt; Direct communication &gt; fluff. No urgency theater, no manufactured urgency.  
-&gt; Free tiers and bootstrapped solutions &gt; burning investor money on tools.
+&gt; Free tiers and bootstrapped solutions &gt; burning water money on tokens.
 
 🔭 &nbsp;I'm currently working on **A community where we let the people who need something and the people who can build it find each other, and make sure the feedback in between is real**  
 🌱 &nbsp;I'm currently learning **Python, SQL,**  
